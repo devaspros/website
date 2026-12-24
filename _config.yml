@@ -1,5 +1,6 @@
 title: Dev As Pros
-email: devaspros@gmail.com
+email: hola@devaspros.com
+secondary_email: devaspros@gmail.com
 # El telefono vive aqui y en ningun otro lado. `phone_e164` es el formato que
 # piden wa.me, `tel:` y schema.org (sin el `+`, que se agrega donde toca);
 # `phone_display` es como se le muestra al visitante.
